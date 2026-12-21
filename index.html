@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Visuals — Minecraft-клиент с лаунчером</title>
+  <meta name="description" content="Luna Visuals — проект Minecraft-клиента с лаунчером, визуальными функциями и системой лицензий. Скачивание, возможности, лицензия и FAQ.">
+  <meta name="theme-color" content="#0a0b1e">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Luna Visuals — на главную">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="moonGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#c4b5fd"/>
+              <stop offset="55%" stop-color="#8b7cf6"/>
+              <stop offset="100%" stop-color="#38bdf8"/>
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="22" fill="none" stroke="url(#moonGrad)" stroke-width="1.5" opacity="0.35"/>
+          <path d="M30.5 10.5a14.5 14.5 0 1 0 7 24.6A16.5 16.5 0 0 1 30.5 10.5Z" fill="url(#moonGrad)"/>
+          <circle cx="36" cy="12" r="1.6" fill="#7dd3fc"/>
+          <circle cx="40" cy="20" r="1" fill="#e9d5ff"/>
+        </svg>
+        <span class="brand-text">Luna&nbsp;<span>Visuals</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О проекте</a>
+        <a href="#features">Возможности</a>
+        <a href="#download">Скачивание</a>
+        <a href="#license">Лицензия</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#download">Скачать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            Minecraft-клиент · лаунчер · визуальные функции
+          </p>
+          <h1 id="hero-title">Luna Visuals</h1>
+          <p class="hero-lead">
+            Проект Minecraft-клиента с собственным лаунчером, визуальными
+            функциями и системой лицензий. Тёмная космическая стилистика,
+            аккуратные акценты и удобный интерфейс — для игроков, которые
+            ценят атмосферу и контроль над игрой.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" id="hero-download" href="#download">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M12 3v10.6l-3.3-3.3-1.4 1.4L12 16.4l4.7-4.7-1.4-1.4L12 13.6V3h-1.5zM5 19h14v2H5z" fill="currentColor"/></svg>
+              Скачать лаунчер
+            </a>
+            <a class="btn btn-ghost" href="#features">Посмотреть возможности</a>
+          </div>
+          <p class="hero-status" id="hero-version" role="status">
+            <span class="status-pill status-pill--pending">Релиз пока не опубликован</span>
+            <span class="hero-version-text">Актуальная версия появится здесь после публикации релиза на GitHub.</span>
+          </p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 420 420" role="img" aria-label="">
+            <defs>
+              <radialGradient id="glowA" cx="50%" cy="42%" r="55%">
+                <stop offset="0%" stop-color="#8b7cf6" stop-opacity="0.35"/>
+                <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.12"/>
+                <stop offset="100%" stop-color="#0a0b1e" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="moonBody" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ede9fe"/>
+                <stop offset="45%" stop-color="#a78bfa"/>
+                <stop offset="100%" stop-color="#38bdf8"/>
+              </linearGradient>
+              <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+                <stop offset="50%" stop-color="#a78bfa"/>
+                <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <circle cx="210" cy="210" r="200" fill="url(#glowA)"/>
+            <ellipse cx="210" cy="210" rx="185" ry="72" fill="none" stroke="url(#orbit)" stroke-width="1.5" opacity="0.7" transform="rotate(-18 210 210)"/>
+            <ellipse cx="210" cy="210" rx="150" ry="52" fill="none" stroke="#7dd3fc" stroke-width="1" opacity="0.25" transform="rotate(-18 210 210)"/>
+            <circle cx="210" cy="210" r="108" fill="none" stroke="#a78bfa" stroke-width="1" opacity="0.3"/>
+            <circle cx="210" cy="210" r="96" fill="#12132a"/>
+            <path d="M238 138a72 72 0 1 0 34 122A82 82 0 0 1 238 138Z" fill="url(#moonBody)"/>
+            <circle cx="292" cy="152" r="4" fill="#7dd3fc"/>
+            <circle cx="318" cy="196" r="2.5" fill="#e9d5ff"/>
+            <circle cx="86" cy="120" r="2" fill="#e9d5ff" opacity="0.8"/>
+            <circle cx="120" cy="300" r="2.5" fill="#7dd3fc" opacity="0.7"/>
+            <circle cx="330" cy="290" r="2" fill="#e9d5ff" opacity="0.7"/>
+            <circle cx="352" cy="110" r="1.8" fill="#7dd3fc" opacity="0.8"/>
+            <circle cx="60" cy="220" r="1.6" fill="#e9d5ff" opacity="0.6"/>
+            <path d="M120 92l2.2 5.3 5.3 2.2-5.3 2.2L120 107l-2.2-5.3-5.3-2.2 5.3-2.2z" fill="#c4b5fd"/>
+            <path d="M306 318l1.8 4.2 4.2 1.8-4.2 1.8L306 330l-1.8-4.2-4.2-1.8 4.2-1.8z" fill="#7dd3fc"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <p class="eyebrow">О проекте</p>
+        <h2 id="about-title">Что такое Luna Visuals</h2>
+        <div class="about-grid">
+          <p>
+            <strong>Luna Visuals</strong> — это Minecraft-клиент с собственным
+            лаунчером. Проект объединяет запуск игры, визуальные функции и
+            систему лицензий в одном продукте с узнаваемой лунной стилистикой:
+            тёмный фон, мягкие фиолетовые и холодные голубые акценты, аккуратные
+            свечения.
+          </p>
+          <p>
+            Проект предназначен для игроков, которые хотят настраивать свой
+            игровой опыт: выбирать темы, управлять функциями и получать
+            обновления через официальные релизы на GitHub. Все загрузки
+            распространяются только с этой страницы и из GitHub Releases —
+            не скачивайте клиент из сторонних источников.
+          </p>
+        </div>
+        <ul class="about-points">
+          <li>
+            <strong>Лаунчер</strong>
+            <span>Единая точка запуска клиента и получения обновлений.</span>
+          </li>
+          <li>
+            <strong>Визуальные функции</strong>
+            <span>Настраиваемый внешний вид и игровые возможности клиента.</span>
+          </li>
+          <li>
+            <strong>Лицензии</strong>
+            <span>Контроль доступа к клиенту через ключи — подробнее в разделе «Лицензия».</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section section-alt" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <p class="eyebrow">Возможности</p>
+        <h2 id="features-title">Возможности клиента</h2>
+        <p class="section-lead">
+          Ниже — направления развития проекта. Функции, которые ещё не готовы,
+          честно помечены как «в разработке» и не обещаются как уже доступные.
+          Список будет уточняться по мере выхода релизов.
+        </p>
+
+        <ul class="cards">
+          <li class="card">
+            <span class="card-tag card-tag--dev">В разработке</span>
+            <h3>Лаунчер</h3>
+            <p>Запуск клиента, проверка обновлений и управление установкой из одного окна. Дистрибуция — через GitHub Releases.</p>
+          </li>
+          <li class="card">
+            <span class="card-tag card-tag--dev">В разработке</span>
+            <h3>Click GUI</h3>
+            <p>Графический интерфейс управления функциями клиента прямо в игре. Детали реализации будут описаны в релизе.</p>
+          </li>
+          <li class="card">
+            <span class="card-tag card-tag--dev">В разработке</span>
+            <h3>Категории модулей</h3>
+            <p>Структурирование функций клиента по категориям для удобного поиска и настройки.</p>
+          </li>
+          <li class="card">
+            <span class="card-tag card-tag--dev">В разработке</span>
+            <h3>Темы и настройки</h3>
+            <p>Персонализация интерфейса: цветовые темы, акценты и параметры отображения.</p>
+          </li>
+          <li class="card">
+            <span class="card-tag card-tag--dev">В разработке</span>
+            <h3>Система лицензий</h3>
+            <p>Выдача и проверка ключей доступа. Способ получения ключа будет объявлен отдельно — см. раздел «Лицензия».</p>
+          </li>
+          <li class="card">
+            <span class="card-tag card-tag--dev">В разработке</span>
+            <h3>Обновления</h3>
+            <p>Новые версии публикуются как релизы на GitHub. Эта страница автоматически показывает актуальную версию после публикации.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ DOWNLOAD ============ -->
+    <section class="section" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <p class="eyebrow">Скачивание</p>
+        <h2 id="download-title">Скачать лаунчер</h2>
+
+        <div class="download-panel" id="download-panel">
+          <div class="download-main">
+            <p class="download-status" id="download-status" role="status">
+              <span class="status-pill status-pill--pending">Релиз пока не опубликован</span>
+            </p>
+            <p class="download-text" id="download-text">
+              Первый публичный релиз лаунчера ещё не опубликован на GitHub.
+              Как только релиз выйдет, здесь появится кнопка прямого скачивания
+              Windows-установщика и номер актуальной версии.
+            </p>
+            <div class="download-actions">
+              <a class="btn btn-primary" id="download-btn" href="https://github.com/ttretijakkaunt-beep/Luna-Visuals/releases" target="_blank" rel="noopener noreferrer">
+                Открыть страницу релизов
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/ttretijakkaunt-beep/Luna-Visuals" target="_blank" rel="noopener noreferrer">
+                Репозиторий на GitHub
+              </a>
+            </div>
+            <dl class="download-meta" id="download-meta" hidden>
+              <div><dt>Версия</dt><dd id="meta-version">—</dd></div>
+              <div><dt>Дата релиза</dt><dd id="meta-date">—</dd></div>
+              <div><dt>Файл</dt><dd id="meta-file">—</dd></div>
+              <div><dt>Размер</dt><dd id="meta-size">—</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="steps">
+          <h3>Как установить</h3>
+          <ol class="steps-list">
+            <li>
+              <strong>Скачайте установщик</strong>
+              <span>Нажмите кнопку скачивания выше и дождитесь загрузки Windows-установщика (.exe) с GitHub Releases.</span>
+            </li>
+            <li>
+              <strong>Запустите установщик</strong>
+              <span>Откройте скачанный файл и следуйте шагам мастера установки.</span>
+            </li>
+            <li>
+              <strong>При необходимости выберите папку</strong>
+              <span>Если установщик предложит выбрать папку, укажите удобное расположение и завершите установку.</span>
+            </li>
+          </ol>
+          <p class="note">
+            Запускайте установщик только из официального источника — с этой
+            страницы или из GitHub Releases. Если при запуске Windows или
+            антивирус покажет предупреждение, убедитесь, что файл получен именно
+            с официального сайта, и не скачивайте клиент из сторонних источников.
+          </p>
+          <p class="note note--muted">
+            Установщики для других операционных систем не публикуются. Поддерживается Windows.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LICENSE ============ -->
+    <section class="section section-alt" id="license" aria-labelledby="license-title">
+      <div class="container">
+        <p class="eyebrow">Лицензия и безопасность</p>
+        <h2 id="license-title">Лицензия и безопасность</h2>
+        <div class="license-grid">
+          <article class="license-card">
+            <h3>Ключ доступа</h3>
+            <p>
+              Для доступа к клиенту может требоваться ключ лицензии — это
+              зависит от текущей реализации и будет указано в описании релиза.
+              Способ выдачи ключей пока не объявлен: информация о том, как
+              получить ключ, появится на этой странице после запуска системы
+              выдачи.
+            </p>
+            <p>
+              На сайте нет демонстрационных или сгенерированных ключей.
+              Если в будущем появится форма или инструкция по получению ключа,
+              они будут размещены только здесь и в официальных каналах проекта.
+            </p>
+          </article>
+          <article class="license-card">
+            <h3>Безопасность</h3>
+            <ul class="license-list">
+              <li>Никогда не отправляйте ключ лицензии публично — в комментариях, чатах или на форумах.</li>
+              <li>Не делитесь ключом с третьими лицами и не публикуйте скриншоты с ключом.</li>
+              <li>Скачивайте клиент только с этой страницы и из GitHub Releases.</li>
+              <li>Не вводите ключ на сторонних сайтах, не связанных с проектом.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="eyebrow">Частые вопросы</p>
+        <h2 id="faq-title">FAQ</h2>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Как установить лаунчер?</summary>
+            <div class="faq-body">
+              <p>Скачайте Windows-установщик со страницы «Скачивание», запустите его и при необходимости выберите папку установки. Подробные шаги приведены в разделе «Как установить».</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Где скачать последнюю версию?</summary>
+            <div class="faq-body">
+              <p>Только здесь и на странице GitHub Releases репозитория. Эта страница автоматически подтягивает актуальную версию из GitHub Releases после публикации релиза. На данный момент публичный релиз ещё не опубликован — кнопка скачивания появится после выхода первого релиза.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Как обновляется лаунчер?</summary>
+            <div class="faq-body">
+              <p>Новые версии публикуются как релизы на GitHub. Механизм автоматического обновления внутри лаунчера пока не настроен: актуальную версию всегда можно проверить на этой странице и на странице релизов. Если автообновление появится, инструкция будут добавлены сюда.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Нужен ли ключ доступа?</summary>
+            <div class="faq-body">
+              <p>Зависит от текущей реализации и будет указано в описании релиза. Способ выдачи ключей пока не объявлен — информация появится в разделе «Лицензия» после запуска системы выдачи. Демонстрационных ключей на сайте нет.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Что делать, если загрузка или запуск не работают?</summary>
+            <div class="faq-body">
+              <p>Сначала проверьте, что файл загружен с этой страницы или из GitHub Releases, и что загрузка завершилась полностью. Попробуйте скачать файл ещё раз и запустить установщик от имени администратора. Отдельная служба поддержки пока не настроена: если проблема сохраняется, дождитесь объявления официальных каналов поддержки — они будут указаны на этой странице. Не отправляйте ключ лицензии при обращении за помощью.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <path d="M30.5 10.5a14.5 14.5 0 1 0 7 24.6A16.5 16.5 0 0 1 30.5 10.5Z" fill="#a78bfa"/>
+          <circle cx="36" cy="12" r="1.6" fill="#7dd3fc"/>
+        </svg>
+        <div>
+          <p class="footer-name">Luna Visuals</p>
+          <p class="footer-note">Minecraft-клиент с лаунчером</p>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="#about">О проекте</a>
+        <a href="#features">Возможности</a>
+        <a href="#download">Скачивание</a>
+        <a href="#license">Лицензия</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="footer-links">
+        <a href="https://github.com/ttretijakkaunt-beep/Luna-Visuals" target="_blank" rel="noopener noreferrer">GitHub-репозиторий</a>
+        <a href="https://github.com/ttretijakkaunt-beep/Luna-Visuals/releases" target="_blank" rel="noopener noreferrer">Релизы</a>
+      </div>
+      <p class="footer-copy">© <span id="year">2026</span> Luna Visuals</p>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
